@@ -1,0 +1,63 @@
+.main_container {
+  background-color: black;
+  box-shadow: 0 0 15px aqua, 0 0 15px aqua;
+  padding: 50px;
+  border-radius: 15px;
+  text-align: center;
+  color: aqua;
+  animation: hari;
+  /* transition: 1s; */
+  animation-duration: 2s;
+}
+@keyframes hari{
+    from{
+        transform: translateX(-800px);
+    }
+    to{
+        transform:0;
+    }
+}
+.main_container:hover{
+    box-shadow: 0 0 15px aqua, 0 0 15px aqua, 0 0 100px aqua;
+    transform: translateY(-10px);
+    transition: 0.5s;
+}
+
+
+h1 {
+  color: aqua;
+  margin-bottom: 40px;
+}
+
+button {
+  padding: 12px 25px;
+  background: rgb(41, 40, 40);
+  color: aqua;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 20px;
+  transition: 1s;
+}
+
+button:hover {
+  background-color: black;
+  color: aqua;
+  box-shadow:  0 0 15px aqua, 0 0 15px aqua;
+}
+
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: rgb(27, 26, 26);
+  background-image: url(logo.jpg);
+  backdrop-filter: saturate(180%) blur(2px);
+  background-repeat: no-repeat;
+  background-size: cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  box-sizing: border-box;
+}
